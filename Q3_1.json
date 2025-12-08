@@ -285,7 +285,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 611000
+        "ts": 610000
     },
     {
         "name": "task2",
@@ -293,7 +293,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 611000
+        "ts": 610000
     },
     {
         "name": "task2",
@@ -464,68 +464,20 @@
         "ts": 1010000
     },
     {
-        "name": "task2",
+        "name": "task3",
         "cat": "task",
         "ph": "B",
-        "pid": 2,
-        "tid": "task2",
+        "pid": 3,
+        "tid": "task3",
         "ts": 1010000
     },
     {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 1060000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 1060000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 1110000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 1110000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 1120000
-    },
-    {
-        "name": "task3",
-        "cat": "task",
-        "ph": "B",
-        "pid": 3,
-        "tid": "task3",
-        "ts": 1120000
-    },
-    {
         "name": "task3",
         "cat": "task",
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 1171000
+        "ts": 1061000
     },
     {
         "name": "task1",
@@ -533,7 +485,7 @@
         "ph": "B",
         "pid": 1,
         "tid": "task1",
-        "ts": 1171000
+        "ts": 1061000
     },
     {
         "name": "task1",
@@ -541,7 +493,7 @@
         "ph": "E",
         "pid": 1,
         "tid": "task1",
-        "ts": 1202000
+        "ts": 1091000
     },
     {
         "name": "task1",
@@ -549,7 +501,7 @@
         "ph": "B",
         "pid": 1,
         "tid": "task1",
-        "ts": 1202000
+        "ts": 1091000
     },
     {
         "name": "task1",
@@ -557,6 +509,54 @@
         "ph": "E",
         "pid": 1,
         "tid": "task1",
+        "ts": 1111000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1111000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1161000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1161000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1212000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1212000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
         "ts": 1222000
     },
     {
@@ -685,7 +685,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 1611000
+        "ts": 1610000
     },
     {
         "name": "task2",
@@ -693,7 +693,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 1611000
+        "ts": 1610000
     },
     {
         "name": "task2",
@@ -781,7 +781,7 @@
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 1861000
+        "ts": 1860000
     },
     {
         "name": "task3",
@@ -885,7 +885,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 2110000
+        "ts": 2111000
     },
     {
         "name": "task2",
@@ -1229,7 +1229,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 3160000
+        "ts": 3161000
     },
     {
         "name": "task2",
@@ -1237,7 +1237,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 3160000
+        "ts": 3161000
     },
     {
         "name": "task2",
@@ -1245,7 +1245,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 3170000
+        "ts": 3171000
     },
     {
         "name": "task1",
@@ -1373,7 +1373,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 3661000
+        "ts": 3660000
     },
     {
         "name": "task2",
@@ -1381,7 +1381,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 3661000
+        "ts": 3660000
     },
     {
         "name": "task2",
@@ -1389,7 +1389,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 3671000
+        "ts": 3670000
     },
     {
         "name": "task3",
@@ -1397,7 +1397,7 @@
         "ph": "B",
         "pid": 3,
         "tid": "task3",
-        "ts": 3671000
+        "ts": 3670000
     },
     {
         "name": "task3",
@@ -1581,7 +1581,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 4160000
+        "ts": 4161000
     },
     {
         "name": "task2",
@@ -1589,7 +1589,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 4160000
+        "ts": 4161000
     },
     {
         "name": "task2",
@@ -1597,7 +1597,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 4170000
+        "ts": 4171000
     },
     {
         "name": "task1",
@@ -1933,7 +1933,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 5160000
+        "ts": 5161000
     },
     {
         "name": "task2",
@@ -2080,68 +2080,20 @@
         "ts": 5510000
     },
     {
-        "name": "task2",
+        "name": "task3",
         "cat": "task",
         "ph": "B",
-        "pid": 2,
-        "tid": "task2",
+        "pid": 3,
+        "tid": "task3",
         "ts": 5510000
     },
     {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 5560000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 5560000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 5610000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 5610000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 5620000
-    },
-    {
-        "name": "task3",
-        "cat": "task",
-        "ph": "B",
-        "pid": 3,
-        "tid": "task3",
-        "ts": 5620000
-    },
-    {
         "name": "task3",
         "cat": "task",
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 5671000
+        "ts": 5560000
     },
     {
         "name": "task1",
@@ -2149,7 +2101,7 @@
         "ph": "B",
         "pid": 1,
         "tid": "task1",
-        "ts": 5671000
+        "ts": 5560000
     },
     {
         "name": "task1",
@@ -2157,7 +2109,7 @@
         "ph": "E",
         "pid": 1,
         "tid": "task1",
-        "ts": 5701000
+        "ts": 5591000
     },
     {
         "name": "task1",
@@ -2165,7 +2117,7 @@
         "ph": "B",
         "pid": 1,
         "tid": "task1",
-        "ts": 5701000
+        "ts": 5591000
     },
     {
         "name": "task1",
@@ -2173,6 +2125,54 @@
         "ph": "E",
         "pid": 1,
         "tid": "task1",
+        "ts": 5611000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 5611000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 5661000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 5661000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 5711000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 5711000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
         "ts": 5721000
     },
     {
@@ -2461,7 +2461,7 @@
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 6461000
+        "ts": 6460000
     },
     {
         "name": "task3",
@@ -2469,7 +2469,7 @@
         "ph": "B",
         "pid": 3,
         "tid": "task3",
-        "ts": 6461000
+        "ts": 6460000
     },
     {
         "name": "task3",
@@ -2477,7 +2477,7 @@
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 6481000
+        "ts": 6480000
     },
     {
         "name": "task1",
@@ -3037,7 +3037,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 8161000
+        "ts": 8160000
     },
     {
         "name": "task2",
@@ -3045,7 +3045,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 8161000
+        "ts": 8160000
     },
     {
         "name": "task2",
@@ -3053,7 +3053,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 8171000
+        "ts": 8170000
     },
     {
         "name": "task3",
@@ -3061,7 +3061,7 @@
         "ph": "B",
         "pid": 3,
         "tid": "task3",
-        "ts": 8171000
+        "ts": 8170000
     },
     {
         "name": "task3",
@@ -3245,7 +3245,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 8661000
+        "ts": 8660000
     },
     {
         "name": "task2",
@@ -3253,7 +3253,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 8661000
+        "ts": 8660000
     },
     {
         "name": "task2",
@@ -3261,7 +3261,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 8671000
+        "ts": 8670000
     },
     {
         "name": "task1",
@@ -3389,7 +3389,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 9161000
+        "ts": 9160000
     },
     {
         "name": "task2",
@@ -3397,7 +3397,7 @@
         "ph": "B",
         "pid": 2,
         "tid": "task2",
-        "ts": 9161000
+        "ts": 9160000
     },
     {
         "name": "task2",
@@ -3405,7 +3405,7 @@
         "ph": "E",
         "pid": 2,
         "tid": "task2",
-        "ts": 9171000
+        "ts": 9170000
     },
     {
         "name": "task3",
@@ -3413,7 +3413,7 @@
         "ph": "B",
         "pid": 3,
         "tid": "task3",
-        "ts": 9171000
+        "ts": 9170000
     },
     {
         "name": "task3",
@@ -3712,67 +3712,67 @@
         "ts": 10010000
     },
     {
-        "name": "task2",
+        "name": "task3",
         "cat": "task",
         "ph": "B",
-        "pid": 2,
-        "tid": "task2",
+        "pid": 3,
+        "tid": "task3",
         "ts": 10010000
     },
     {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 10060000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 10060000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 10110000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "B",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 10110000
-    },
-    {
-        "name": "task2",
-        "cat": "task",
-        "ph": "E",
-        "pid": 2,
-        "tid": "task2",
-        "ts": 10120000
-    },
-    {
-        "name": "task3",
-        "cat": "task",
-        "ph": "B",
-        "pid": 3,
-        "tid": "task3",
-        "ts": 10120000
-    },
-    {
         "name": "task3",
         "cat": "task",
         "ph": "E",
         "pid": 3,
         "tid": "task3",
-        "ts": 10171000
+        "ts": 10060000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "B",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 10060000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "E",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 10091000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "B",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 10091000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "E",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 10111000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 10111000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 10161000
     }
 ]
