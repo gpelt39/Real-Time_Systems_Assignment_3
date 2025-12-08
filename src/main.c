@@ -19,6 +19,7 @@
 
 #include "utils/traces/traces.h"
 #include "utils/delay.h"
+#include "utils/policies/npp/npp.h"
 
 SemaphoreHandle_t sem1;
 SemaphoreHandle_t sem2;
@@ -40,7 +41,7 @@ void vTask1(void *pvParameters)
         // log job completion in case the semaphore is already claimed by another task
         logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         // lock the resource
-        if (xSemaphoreTake(sem1, portMAX_DELAY) == pdPASS) 
+        if (NPPlock() == pdPASS) 
         {
             // log job start after acquiring the semaphore to record preemptions caused by a release of the needed semaphore by a lower priority task
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
@@ -50,7 +51,7 @@ void vTask1(void *pvParameters)
             // log job completion to record preemptions by a higher priority task that is waiting on the semaphore
             logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             // unlock the resource
-            xSemaphoreGive(sem1);
+            NPPunlock();
             // log job start to record the end of preemptions caused by releasing the semaphore
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         }
@@ -81,14 +82,14 @@ void vTask2(void *pvParameters)
         busyDelay(50);
         logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         // lock the resource
-        if (xSemaphoreTake(sem2, portMAX_DELAY) == pdPASS) 
+        if (NPPlock() == pdPASS) 
         {
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             printf("Task 2 accessed shared resource\n");
             busyDelay(50);
             logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             // unlock the resource
-            xSemaphoreGive(sem2);
+            NPPunlock();
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         }
         else
@@ -118,14 +119,14 @@ void vTask3(void *pvParameters)
         busyDelay(50);
         logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         // lock the resource
-        if (xSemaphoreTake(sem1, portMAX_DELAY) == pdPASS) 
+        if (NPPlock() == pdPASS) 
         {
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             printf("Task 3 accessed shared resource\n");
             busyDelay(100);
             logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             // unlock the resource
-            xSemaphoreGive(sem1);
+            NPPunlock();
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         }
         else
@@ -155,14 +156,14 @@ void vTask4(void *pvParameters)
         busyDelay(200);
         logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         // lock the resource
-        if (xSemaphoreTake(sem2, portMAX_DELAY) == pdPASS) 
+        if (NPPlock() == pdPASS) 
         {
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             printf("Task 4 accessed shared resource\n");
             busyDelay(50);
             logEvent(taskID, JOB_COMPLETION, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
             // unlock the resource
-            xSemaphoreGive(sem2);
+            NPPunlock();
             logEvent(taskID, JOB_START, (uint32_t)(xTaskGetTickCount() * portTICK_PERIOD_MS));
         }
         else
@@ -203,6 +204,7 @@ int main() {
                 cyw43_arch_gpio_put(CYW43_WL_GPIO_LED_PIN, 0);
                 // initialize the logger and start the logging task
                 initLogger();
+                initNPP();
                 
                 TaskHandle_t t1Handle, t2Handle, t3Handle, t4Handle;        
                 // create the LED blink task (executing vLedBlink at priority 2)
@@ -211,12 +213,7 @@ int main() {
                 xTaskCreate(vTask3, "Task 3", 8192, NULL, 2, &t3Handle);
                 xTaskCreate(vTask4, "Task 4", 8192, NULL, 1, &t4Handle);
                 printf("Tasks created\n");
-                
-                // create semaphores
-                sem1 = xSemaphoreCreateBinary();
-                xSemaphoreGive(sem1);
-                sem2 = xSemaphoreCreateBinary();
-                xSemaphoreGive(sem2);
+
                 // start the scheduler
                 printf("Scheduler started\n");
                 vTaskStartScheduler();
