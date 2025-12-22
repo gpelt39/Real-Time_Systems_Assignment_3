@@ -1,0 +1,82 @@
+[
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 1000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 11000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 11000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 21000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "B",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 21000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "E",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 31000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "B",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 31000
+    },
+    {
+        "name": "task1",
+        "cat": "task",
+        "ph": "E",
+        "pid": 1,
+        "tid": "task1",
+        "ts": 61000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "B",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 61000
+    },
+    {
+        "name": "task2",
+        "cat": "task",
+        "ph": "E",
+        "pid": 2,
+        "tid": "task2",
+        "ts": 82000
+    }
+]
